@@ -1,0 +1,43 @@
+# MIMIC-IV / patient data
+mimic*/
+data/
+raw/
+*.csv
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.gz
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# Secrets & Credentials
+secrets/
+credentials/
+*.pem
+*.key
+
+# Targeted Generated Model Artifacts & Metrics
+mimic_xgb_metrics.json
+mimic_xgb_baseline.json
+modelai_ablation_results.json
+modelai_ablation_results.csv
+*.json.tmp
+results/
+logs/
+*.joblib
+*.bin
+
+# IDE & OS Metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
