@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this research artifact in your research, please cite it as below."
+authors:
+  - family-names: "Bagherian Kasgari"
+    given-names: "Abbas"
+title: "ModelAI Research Artifact: Temporal Clinical Intelligence Benchmark on MIMIC-IV"
+version: "1.0.0"
+date-released: 2026-08-27
+repository-code: "https://github.com/DrbagherianCode/ModelAI-Research-Artifact"
+license: MIT

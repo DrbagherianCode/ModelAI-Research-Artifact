@@ -19,3 +19,13 @@ The baseline uses conventional first-12-hour features and XGBoost. The ModelAI e
 ## Interpretation
 
 Performance differences should be interpreted as evidence about incremental predictive value of the engineered feature blocks, not as proof of clinical utility or causal effectiveness.
+
+## Data Access & Dry-Run Testing
+
+MIMIC-IV data are not included in this repository. Researchers must obtain credentialed access through PhysioNet and comply with the MIMIC-IV Data Use Agreement (DUA).
+
+For local dry-run testing without PhysioNet access, researchers can place mock CSV files matching the standard MIMIC-IV schema inside `src/data/` (or `data/`):
+- `patients.csv.gz`: `[subject_id, gender, anchor_age]`
+- `admissions.csv.gz`: `[subject_id, hadm_id, hospital_expire_flag]`
+- `icustays.csv.gz`: `[subject_id, hadm_id, stay_id, intime, outtime]`
+- `chartevents.csv.gz`: `[stay_id, charttime, itemid, valuenum]`
