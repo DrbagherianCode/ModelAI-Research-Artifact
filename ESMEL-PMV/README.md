@@ -1,0 +1,4 @@
+# ESMEL: prolonged mechanical ventilation prediction
+Implementation 8. See README_RUN_V4.md for the pipeline and test_v4_synthetic.py for synthetic verification. Set ESMEL_DATA_ROOT to the locally authorized PhysioNet v1.1.0 data directory (doi:10.13026/wewp-sj67). The default private workstation path has been replaced with a relative data directory.
+The archived_validation_dry_run directory contains only aggregate outputs from the archived validation exercise. These are not the implementation-8 test results reported in the paper. requirements_frozen.txt describes an archived environment; it does not attest to the environment of the final test run.
+Copyright ModelAI Ltd. All rights reserved for ModelAI-owned study materials in this directory. Original data and third-party works remain subject to their respective terms.

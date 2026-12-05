@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+data/
+outputs/
+outputs_v4/
+**/predictions.csv
+*.pt

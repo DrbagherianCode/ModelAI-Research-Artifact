@@ -1,0 +1,5 @@
+model,next_state_accuracy,transition_validity_rate
+M4,0.8813030421726074,0.9999521260390825
+C1_permuted_alerts,0.8804021412717065,0.9999129564346955
+C2_shuffled_states,0.8711972842407626,1.0
+C3_random_automaton,0.6107585846716282,1.0
