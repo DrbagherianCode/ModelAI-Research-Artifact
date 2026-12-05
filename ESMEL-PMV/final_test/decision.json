@@ -1,0 +1,18 @@
+{
+  "split": "test",
+  "dry_run": false,
+  "freeze_manifest_problems": [],
+  "checks": {
+    "a_auroc_gain_over_B1": false,
+    "b_auprc_gain_over_B1": false,
+    "c_brier_noninferior": true,
+    "d_robust_to_missing_alerts_0.2": true
+  },
+  "primary_hypothesis_supported": false,
+  "interpretation": "no improvement of M4 over B0 or B1 shown",
+  "expert_structure_claim_weakened_by_controls": [
+    "C1_permuted_alerts",
+    "C2_shuffled_states",
+    "C3_random_automaton"
+  ]
+}
